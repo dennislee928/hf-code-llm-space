@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.python-version
+.venv/
+venv/
+.idea/
+.vscode/
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+*.zip
